@@ -1,0 +1,104 @@
+{
+  "routines": [
+    {
+      "id": "0",
+      "name": "Mesociclo 1",
+      "exerciseDays": [
+        {
+          "id": 0,
+          "day": "Day 1",
+          "exercises": [
+            {
+              "name": "Abductores/Aductores",
+              "sets": [
+                "4 x 25"
+              ],
+              "description": "Abrir + Cerrar",
+              "RIR": "0",
+              "external_link": ""
+            },
+            {
+              "name": "Tirón Glúteo con cuerda en polea",
+              "sets": [
+                "4 x 20/15"
+              ],
+              "description": "En la última serie\nhacemos una micro pausa de 10 segundos y continuamos hasta llegar al fallo.",
+              "RIR": "0",
+              "external_link": ""
+            },
+            {
+              "name": "Hip Thrust",
+              "sets": [
+                "4 x 15/10"
+              ],
+              "description": "",
+              "RIR": "0",
+              "external_link": ""
+            },
+            {
+              "name": "Curl Femoral sentada/Tumbada",
+              "sets": [
+                "4 x 15/10"
+              ],
+              "description": "",
+              "RIR": "0",
+              "external_link": ""
+            },
+            {
+              "name": "Patada de glúteo en polea",
+              "sets": [
+                "4 x 20/15"
+              ],
+              "description": "en la última serie hacemos\nuna micro pausa de 10 segundos y continuamos hasta llegar al fallo.",
+              "RIR": "0",
+              "external_link": ""
+            },
+            {
+              "name": "Sentadilla Sumo Multipower",
+              "sets": [
+                "4 x 15/10"
+              ],
+              "description": "2 descendentes última serie",
+              "RIR": "0",
+              "external_link": ""
+            },
+            {
+              "name": "Hiper extensiones (glúteos / femoral) + zancadas con mancuernas",
+              "sets": [
+                "4 x 20/15 + 4 x 12/10"
+              ],
+              "description": "",
+              "RIR": "0",
+              "external_link": ""
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "day": "Day 2",
+          "exercises": [
+            {
+              "name": "Jalón al pecho agarre abierto",
+              "sets": [
+                "4 x 20/15"
+              ],
+              "description": "",
+              "RIR": "0",
+              "external_link": ""
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "day": "Day 3",
+          "exercises": []
+        },
+        {
+          "id": 3,
+          "day": "Day 4",
+          "exercises": []
+        }
+      ]
+    }
+  ]
+}
